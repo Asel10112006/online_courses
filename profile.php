@@ -1,0 +1,1 @@
+<?php require 'includes/academy.php';requireLogin();require 'includes/header.php';?><main class="container"><div class="intro"><h1><?=e($_SESSION['user_name'])?></h1><p><?=tr('Жеке кабинет','Личный кабинет','My account')?></p><a class="main-btn" href="my_courses.php"><?=tr('Менің курстарым','Мои курсы','My courses')?></a></div></main><?php require 'includes/footer.php';?>

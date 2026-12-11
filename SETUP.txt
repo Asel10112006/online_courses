@@ -1,0 +1,7 @@
+EduSmart Premium - PHP / MySQL
+1. XAMPP: Apache + MySQL. Copy folder into htdocs/edusmart.
+2. Import database.sql in phpMyAdmin for a NEW database. Keep existing database if already installed.
+3. Open http://localhost/edusmart/index.php.
+4. Hosting: configure DB_HOST, DB_NAME, DB_USER, DB_PASS, HTTPS. GitHub Pages cannot run PHP.
+5. Google Search Console: verify the actual hosted domain, submit its public URL for indexing. No indexing guarantee.
+6. SMS, email verification and Google OAuth are not implemented in this build. PWA manifest is preliminary; no offline support. Do not deploy for public registration before security review.

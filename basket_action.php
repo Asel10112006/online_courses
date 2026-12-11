@@ -1,0 +1,1 @@
+<?php require 'includes/academy.php';checkpost();$id=(int)($_POST['id']??0);course($pdo,$id);$a=$_POST['action']??'';if(!in_array($a,['cart','favorites','compare'],true))exit('Invalid action');if(isset($_SESSION[$a][$id]))unset($_SESSION[$a][$id]);elseif($a!=='compare'||count($_SESSION[$a]??[])<3)$_SESSION[$a][$id]=true;header('Location: '.$a.'.php');exit;
